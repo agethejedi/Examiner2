@@ -1,0 +1,1 @@
+export const CONFIG={WHOIS_API_URL:'https://<your-worker>.workers.dev/whois?domain=',ABA_API_URL:'https://<your-worker>.workers.dev/aba?rn=',ETHERSCAN_API_KEY:''};
